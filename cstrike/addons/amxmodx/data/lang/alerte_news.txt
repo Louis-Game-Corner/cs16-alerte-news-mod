@@ -1,0 +1,129 @@
+// ====================================================================
+//  ALERTE NEWS - Language file (v1.1)
+//  Fichier de langues d'Alerte News (v1.1)
+//
+//  Encoding / Encodage : UTF-8 WITHOUT BOM, ASCII characters only
+//  (CS 1.6 HUD does not display accents reliably).
+//
+//  To add a language: copy the whole [en] block, change the tag
+//  (for example [de]) and translate the texts. Keep every %d / %s
+//  in the same order as the English text.
+// ====================================================================
+
+[en]
+// ---- Generic / chat ----
+ANEWS_PREFIX = ALERTE NEWS
+ANEWS_WELCOME = Alerte News is active! Type /journaliste to open the menu.
+ANEWS_NONE = None
+ANEWS_ROLE_HUD = YOU ARE YOUR TEAM'S ALERTE NEWS REPORTER!^nSlot 3: Camera (Right click) | Slot 2: P228
+ANEWS_ROLE_CHAT = You are the Reporter! Third-person view is enabled while you are not filming.
+ANEWS_NO_BUY = Buying is forbidden for the Press!
+ANEWS_NO_HOSTAGE = Reporters cannot rescue hostages!
+ANEWS_SWITCH_CAM = Switch to Slot 3 (Camera) to film!
+
+// ---- Camera HUD ----
+ANEWS_HUD_REC = [ O REC ] ALERTE NEWS - LIVE^nT ratings: %d pts  |  CT ratings: %d pts
+ANEWS_HUD_IDLE = Third-person view | Slot 3: Film (Right click) | Slot 2: P228 | T: %d | CT: %d
+
+// ---- Score alerts ----
+ANEWS_SCORE_PTS = +%d RATINGS POINTS!
+ANEWS_R_ENEMY = ENEMY FRAMED LIVE!
+ANEWS_R_DUEL_HS = FULL DUEL + HEADSHOT FILMED!
+ANEWS_R_DUEL = FULL DUEL FILMED!
+ANEWS_R_KILL_HS = HEADSHOT FILMED LIVE!
+ANEWS_R_KILL = KILL CAPTURED!
+ANEWS_R_PLANT = EXCLUSIVE: BOMB PLANT FILMED!
+ANEWS_R_DEFUSE = EXCLUSIVE: HEROIC DEFUSAL!
+ANEWS_R_HOSTAGE = EXCLUSIVE: HOSTAGE RESCUED LIVE!
+ANEWS_R_EXPLODE = JACKPOT: EXPLOSION FILMED FROM A DISTANCE!
+ANEWS_R_DUELWIN = FINAL DUEL WON!
+
+// ---- Round recap (HUD + chat) ----
+ANEWS_FLASH_TITLE = === [ ALERTE NEWS - NEWS FLASH ] ===
+ANEWS_HEAD_BLACKOUT = BLACK SCREEN: no reporter brought back any footage!
+ANEWS_HEAD_WIN_T = SPECIAL REPORT: %s (T) wins the ratings war!
+ANEWS_HEAD_WIN_CT = SPECIAL REPORT: %s (CT) wins the ratings war!
+ANEWS_HEAD_TIE = PERFECT TIE BETWEEN THE TWO NEWS CHANNELS!
+ANEWS_FLASH_SCORES = Terro (%s): %d pts  |  Counter (%s): %d pts
+ANEWS_CHAT_T = Terrorist reporter %s: %d pts
+ANEWS_CHAT_CT = Counter-Terrorist reporter %s: %d pts
+
+// ---- Final duel ----
+ANEWS_DUEL_HUD = FINAL REPORTERS' DUEL!^nOnly the two reporters are left - %d s^nIf time runs out, the best ratings survive
+ANEWS_DUEL_TIMEOUT = Time is up! The ratings decide the reporters' fate.
+
+// ---- Menu ----
+ANEWS_MENU_TITLE = Alerte News - Menu
+ANEWS_MENU_TOGGLE = Alerte News mod: %s%s
+ANEWS_MENU_HELP = How to play
+ANEWS_MENU_EXIT = Exit
+ANEWS_MENU_ADMIN = (admin only)
+ANEWS_STATE_ON = ENABLED
+ANEWS_STATE_OFF = DISABLED
+ANEWS_STATE_PENDING = (next round)
+ANEWS_LANG_SET = Language set to English.
+ANEWS_NOT_ADMIN = Only the server admin can change this setting.
+ANEWS_TOGGLED_ON = %s enabled Alerte News. It starts next round.
+ANEWS_TOGGLED_OFF = %s disabled Alerte News. It stops next round.
+ANEWS_HELP_1 = Each round, one reporter per team is chosen. Slot 3 = camera, Right click = REC.
+ANEWS_HELP_2 = Film kills, headshots, bomb and hostages with a clear line of sight to earn ratings points.
+ANEWS_HELP_3 = The team with the most ratings points wins the news flash at the end of the round.
+
+[fr]
+// ---- Generique / chat ----
+ANEWS_PREFIX = ALERTE NEWS
+ANEWS_WELCOME = Alerte News est actif ! Tape /journaliste pour ouvrir le menu.
+ANEWS_NONE = Aucun
+ANEWS_ROLE_HUD = TU ES LE REPORTER ALERTE NEWS DE TON EQUIPE !^nSlot 3 : Camera (Clic droit) | Slot 2 : P228
+ANEWS_ROLE_CHAT = Tu es Reporter ! Vue 3e personne activee hors tournage.
+ANEWS_NO_BUY = Achat interdit pour la Presse !
+ANEWS_NO_HOSTAGE = Les reporters ne peuvent pas secourir les otages !
+ANEWS_SWITCH_CAM = Passe sur le Slot 3 (Camera) pour filmer !
+
+// ---- HUD camera ----
+ANEWS_HUD_REC = [ O REC ] ALERTE NEWS - EN DIRECT^nAudimat Terro : %d pts  |  Audimat Counter : %d pts
+ANEWS_HUD_IDLE = Vue 3e Personne | Slot 3: Filmer (Clic droit) | Slot 2: P228 | T: %d | CT: %d
+
+// ---- Alertes de score ----
+ANEWS_SCORE_PTS = +%d PTS D'AUDIMAT !
+ANEWS_R_ENEMY = ENNEMI CADRE EN DIRECT !
+ANEWS_R_DUEL_HS = DUEL COMPLET + HEADSHOT FILME !
+ANEWS_R_DUEL = DUEL COMPLET !
+ANEWS_R_KILL_HS = HEADSHOT FILME EN DIRECT !
+ANEWS_R_KILL = ELIMINATION CAPTUREE !
+ANEWS_R_PLANT = EXCLU : POSE DE BOMBE FILMEE !
+ANEWS_R_DEFUSE = EXCLU : DESAMORCAGE HEROIQUE !
+ANEWS_R_HOSTAGE = EXCLU : OTAGE SECOURU EN DIRECT !
+ANEWS_R_EXPLODE = JACKPOT : EXPLOSION FILMEE A DISTANCE !
+ANEWS_R_DUELWIN = DUEL FINAL REMPORTE !
+
+// ---- Recap de fin de manche (HUD + chat) ----
+ANEWS_FLASH_TITLE = === [ ALERTE NEWS - FLASH INFO ] ===
+ANEWS_HEAD_BLACKOUT = ECRAN NOIR : Aucun reporter n'a ramene d'images !
+ANEWS_HEAD_WIN_T = FLASH SPECIAL : %s (TERRO) rafle l'audimat !
+ANEWS_HEAD_WIN_CT = FLASH SPECIAL : %s (COUNTER) rafle l'audimat !
+ANEWS_HEAD_TIE = EGALITE PARFAITE ENTRE LES DEUX CHAINES D'INFO !
+ANEWS_FLASH_SCORES = Terro (%s) : %d pts  |  Counter (%s) : %d pts
+ANEWS_CHAT_T = Reporter Terroriste %s : %d pts
+ANEWS_CHAT_CT = Reporter Counter-Terroriste %s : %d pts
+
+// ---- Duel final ----
+ANEWS_DUEL_HUD = DUEL FINAL DES REPORTERS !^nIl ne reste que les deux reporters - %d s^nSi le temps s'ecoule, le meilleur audimat survit
+ANEWS_DUEL_TIMEOUT = Temps ecoule ! L'audimat departage les reporters.
+
+// ---- Menu ----
+ANEWS_MENU_TITLE = Alerte News - Menu
+ANEWS_MENU_TOGGLE = Mod Alerte News : %s%s
+ANEWS_MENU_HELP = Comment jouer
+ANEWS_MENU_EXIT = Quitter
+ANEWS_MENU_ADMIN = (admin uniquement)
+ANEWS_STATE_ON = ACTIVE
+ANEWS_STATE_OFF = DESACTIVE
+ANEWS_STATE_PENDING = (prochaine manche)
+ANEWS_LANG_SET = Langue : Francais.
+ANEWS_NOT_ADMIN = Seul l'administrateur du serveur peut modifier ce reglage.
+ANEWS_TOGGLED_ON = %s a active Alerte News. Il demarre a la prochaine manche.
+ANEWS_TOGGLED_OFF = %s a desactive Alerte News. Il s'arrete a la prochaine manche.
+ANEWS_HELP_1 = A chaque manche, un reporter par equipe est designe. Slot 3 = camera, Clic droit = REC.
+ANEWS_HELP_2 = Filme kills, headshots, bombe et otages avec une ligne de vue directe pour gagner des points d'audimat.
+ANEWS_HELP_3 = L'equipe qui a le plus d'audimat remporte le flash info en fin de manche.
